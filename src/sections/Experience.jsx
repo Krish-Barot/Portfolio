@@ -15,6 +15,12 @@ const experiences = [
         duration: "Sep 2024 – Aug 2025",
         description: "Built an accessible job portal with React and Tailwind, integrated an AI chatbot, implemented secure authentication, and optimized performance to improve usability and reduce support overhead.",
     },
+    {
+        role: "AI Full Stack Developer",
+        company: "Kenoxis Technologies",
+        duration: "May 2026 – Aug 2026",
+        description: "Developed production features for HearthLine, an AI-powered senior care platform, using Next.js, React, Node.js, PostgreSQL, MongoDB, Redis, and cloud services. Built and tested REST APIs, data workflows, dashboards, and privacy-focused features while collaborating through Git and agile development.",
+    }
 ];
 
 function ExperienceItem({ exp, idx, start, end, scrollYProgress, layout }) {
@@ -104,7 +110,7 @@ export default function Experience() {
                         {isMobile && (
                             <div className="relative w-full max-w-md">
                                 <div className="absolute left-0 top-0 bottom-0 w-1.5 bg-white/15 rounded">
-                                    <motion.div className="absolute top-0 left-0 w-1.5 bg-white rounded origin-top" style={{height: lineSize}}>
+                                    <motion.div className="absolute top-0 left-0 w-1.5 bg-white rounded origin-top" style={{ height: lineSize }}>
                                     </motion.div>
                                 </div>
                                 <div className="relative flex flex-col gap-10 ml-10 mt-6 pb-28">
